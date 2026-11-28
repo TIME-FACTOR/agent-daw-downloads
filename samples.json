@@ -1,0 +1,1502 @@
+{
+ "schema": 1,
+ "generated": "2026-11-28T17:07:15Z",
+ "packs": [
+  {
+   "id": "272-merry-orks",
+   "name": "272 Merry Orks",
+   "author": "Karoryfer Samples",
+   "description": "Karoryfer Samples open source sample library 272 Merry Orks",
+   "source": "https://github.com/sfzinstruments/karoryfer.272-merry-orks",
+   "license": "CC0-1.0",
+   "kind": "multisample",
+   "tags": [
+    "orchestra"
+   ],
+   "versions": [
+    {
+     "version": "1.001",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/karoryfer.272-merry-orks/releases/download/v1.001/Karoryfer.272_Merry_Orks.v1.001.zip",
+      "sha256": "c5151c24a57fddfc3997d52df3506bbfceaf4ed897fc587ee4190ba79886c427",
+      "size": 40439723,
+      "root": "272_Merry_Orks",
+      "files": 272,
+      "unpackedSize": 45627888,
+      "formats": [
+       "wav"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "aliexpress-erhu",
+   "name": "AliExpress Erhu",
+   "author": "Karoryfer Samples",
+   "description": "Open source samples of an inexpensive erhu",
+   "source": "https://github.com/sfzinstruments/aliexpress-erhu",
+   "license": "CC0-1.0",
+   "kind": "multisample",
+   "tags": [
+    "erhu",
+    "strings",
+    "folk"
+   ],
+   "versions": [
+    {
+     "version": "1.000",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/aliexpress-erhu/releases/download/v1.000/aliexpress-erhu_v1000.zip",
+      "sha256": "2f54cc1a19ccd842f1c05eeb136416e680633ff4112201d14f6bf9931aad3fe0",
+      "size": 81597246,
+      "files": 170,
+      "unpackedSize": 92831014,
+      "formats": [
+       "wav"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "bear-sax",
+   "name": "Bear Sax",
+   "author": "Karoryfer Samples",
+   "description": "Karoryfer Samples open source instrument Bear Sax",
+   "source": "https://github.com/sfzinstruments/karoryfer.bear-sax",
+   "license": "CC0-1.0",
+   "kind": "multisample",
+   "tags": [
+    "saxophone",
+    "wind"
+   ],
+   "versions": [
+    {
+     "version": "1.004",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/karoryfer.bear-sax/releases/download/v1.004/Karoryfer.Bear_Sax.v1.004.zip",
+      "sha256": "66c28ea361c86943b2e2bcda6ca48cf105fec4f60a8f40e7c6bbf584be45c654",
+      "size": 131505201,
+      "root": "Bear_Sax",
+      "files": 755,
+      "unpackedSize": 146559956,
+      "formats": [
+       "wav"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "big-little-bass",
+   "name": "Big Little Bass",
+   "author": "Karoryfer Samples",
+   "description": "A very big bass guitar played like a very small bass",
+   "source": "https://github.com/sfzinstruments/karoryfer.big-little-bass",
+   "license": "CC0-1.0",
+   "kind": "multisample",
+   "tags": [
+    "bass",
+    "guitar"
+   ],
+   "versions": [
+    {
+     "version": "1.000",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/karoryfer.big-little-bass/releases/download/v1.000/Big_Little_Bass_1000.zip",
+      "sha256": "f35d877f29853e027190e36cc3fdd8d59f3f54e65c8bbe320530087a10cbb4d9",
+      "size": 263554264,
+      "files": 440,
+      "unpackedSize": 318178079,
+      "formats": [
+       "wav"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "big-rusty-drums",
+   "name": "Big Rusty Drums",
+   "author": "Karoryfer Samples",
+   "description": "Sample pack by Karoryfer Samples.",
+   "source": "https://github.com/sfzinstruments/karoryfer.big-rusty-drums",
+   "license": "CC0-1.0",
+   "kind": "one-shots",
+   "tags": [
+    "drums"
+   ],
+   "versions": [
+    {
+     "version": "1.100",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/karoryfer.big-rusty-drums/releases/download/v1.100/Big_Rusty_Drums_1100.zip",
+      "sha256": "d4a9990acd19376d91ce446dae415c81428728b5adebb6a88eddbb3a6aac8744",
+      "size": 619600370,
+      "files": 4466,
+      "unpackedSize": 730903978,
+      "formats": [
+       "flac",
+       "wav"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "black-and-blue-basses",
+   "name": "Black And Blue Basses",
+   "author": "Karoryfer Samples",
+   "description": "Black And Blue Basses free bass guitar sample library for 2023 KVRDC",
+   "source": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses",
+   "license": "CC0-1.0",
+   "kind": "multisample",
+   "tags": [
+    "bass",
+    "guitar"
+   ],
+   "versions": [
+    {
+     "version": "1.002",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/releases/download/v1.002/Black_And_Blue_Basses_1002.zip",
+      "sha256": "cf77fc782abf996826fe75cfd948d356968de7c8b967c471c6a433835d2b4f55",
+      "size": 1008690586,
+      "files": 2208,
+      "unpackedSize": 1134211746,
+      "formats": [
+       "wav"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "black-and-green-guitars",
+   "name": "Black And Green Guitars",
+   "author": "Karoryfer Samples",
+   "description": "Open source electric guitar sample library",
+   "source": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars",
+   "license": "CC0-1.0",
+   "kind": "multisample",
+   "tags": [
+    "guitar"
+   ],
+   "versions": [
+    {
+     "version": "1.000",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/releases/download/v1.000/Karoryfer_Black_And_Green_Guitars_1000.zip",
+      "sha256": "ba95221d32fb6386c5d0a0799b93904fd55520aca017c5f121da290075c140c0",
+      "size": 481838512,
+      "files": 1776,
+      "unpackedSize": 581531830,
+      "formats": [
+       "wav"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "body-percussion",
+   "name": "Body Percussion",
+   "author": "D. Smolken",
+   "description": "Body percussion samples",
+   "source": "https://github.com/sfzinstruments/body_percussion",
+   "license": "CC0-1.0",
+   "kind": "one-shots",
+   "tags": [
+    "percussion"
+   ],
+   "versions": [
+    {
+     "version": "4ac9d89",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/body_percussion/archive/4ac9d8966679c648b62fa10a188179e186b97f24.zip",
+      "sha256": "5a4a9dbf23c4f499c8a113e1be7f3a4128d8968c9ca279e192a8724ddd200c9f",
+      "size": 39120945,
+      "root": "body_percussion-4ac9d8966679c648b62fa10a188179e186b97f24",
+      "files": 202,
+      "unpackedSize": 61733852,
+      "formats": [
+       "wav"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "caveman-cosmonaut",
+   "name": "Caveman Cosmonaut",
+   "author": "Karoryfer Samples",
+   "description": "Caveman Cosmonaut sample-based synth",
+   "source": "https://github.com/sfzinstruments/karoryfer.caveman-cosmonaut",
+   "license": "CC0-1.0",
+   "kind": "multisample",
+   "tags": [
+    "synth"
+   ],
+   "versions": [
+    {
+     "version": "1.001",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/karoryfer.caveman-cosmonaut/releases/download/v1.001/Karoryfer.Caveman_Cosmonaut.v1.001.zip",
+      "sha256": "e494eb1656b9d637473a9782b68dacc33ea7edc535369965d333c4db5fb3fe21",
+      "size": 97546345,
+      "root": "Caveman_Cosmonaut",
+      "files": 370,
+      "unpackedSize": 109170017,
+      "formats": [
+       "wav"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "cithara-barbarica",
+   "name": "Cithara Barbarica",
+   "author": "Karoryfer Samples",
+   "description": "10-string medieval lyre",
+   "source": "https://github.com/sfzinstruments/cithara-barbarica",
+   "license": "CC0-1.0",
+   "kind": "multisample",
+   "tags": [
+    "lyre",
+    "folk"
+   ],
+   "versions": [
+    {
+     "version": "1.000",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/cithara-barbarica/releases/download/v1.000/cithara-barbarica_v1000.zip",
+      "sha256": "e348ed12e7da31f526c7f943cf8e12fed6e6d69f5645d1c07ad01bea940c6f7e",
+      "size": 176634198,
+      "files": 200,
+      "unpackedSize": 239055053,
+      "formats": [
+       "wav"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "cowsynth",
+   "name": "Cowsynth",
+   "author": "Karoryfer Samples",
+   "description": "Karoryfer Samples open source instrument Cowsynth",
+   "source": "https://github.com/sfzinstruments/karoryfer.cowsynth",
+   "license": "CC0-1.0",
+   "kind": "multisample",
+   "tags": [
+    "synth"
+   ],
+   "versions": [
+    {
+     "version": "1.001",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/karoryfer.cowsynth/releases/download/v1.001/Karoryfer.Cowsynth.v1.001.zip",
+      "sha256": "2c80a928db69280d3f8f4d066383c9f6adc0d8ba086c6f1a1abe2c5eaa5fc239",
+      "size": 14072509,
+      "root": "Cowsynth",
+      "files": 40,
+      "unpackedSize": 14832612,
+      "formats": [
+       "wav"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "dim-cabasa",
+   "name": "Dim Cabasa",
+   "author": "kinwie",
+   "description": "Dim Cabasa - 250 direct, unprocessed 24bit 48kHz flac samples",
+   "source": "https://github.com/sfzinstruments/kinwie.dim-cabasa",
+   "license": "CC-BY-4.0",
+   "attribution": "Dim Cabasa by kinwie, played by Dimas Syah (CC-BY-4.0)",
+   "kind": "one-shots",
+   "tags": [
+    "percussion"
+   ],
+   "versions": [
+    {
+     "version": "016457e",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/kinwie.dim-cabasa/archive/016457e51a3e6558ab49676789260b54ff52ff1b.zip",
+      "sha256": "499bbff879165cac8f562826c5bb8369ce5bbd95f5764bdc71aadb69a03219d5",
+      "size": 10825373,
+      "root": "kinwie.dim-cabasa-016457e51a3e6558ab49676789260b54ff52ff1b",
+      "files": 250,
+      "unpackedSize": 11795011,
+      "formats": [
+       "flac"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "smolken-double-bass",
+   "name": "Double Bass",
+   "author": "D. Smolken",
+   "description": "D. Smolken's open source double bass instrument",
+   "source": "https://github.com/sfzinstruments/dsmolken.double-bass",
+   "license": "CC0-1.0",
+   "kind": "multisample",
+   "tags": [
+    "bass",
+    "double-bass"
+   ],
+   "versions": [
+    {
+     "version": "1.001",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/dsmolken.double-bass/releases/download/v1.001/DSmolken.double_bass.v1.001.zip",
+      "sha256": "380986bb52ee6b6469d28e9089792a3ed37cbd163fe5a19160bf4f98785e7ccb",
+      "size": 265232156,
+      "root": "dsmolken_double_bass",
+      "files": 401,
+      "unpackedSize": 288893301,
+      "formats": [
+       "wav"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "drs-kit",
+   "name": "DRS Kit",
+   "author": "DrumGizmo team",
+   "description": "DrumGizmo DRSKit v1.0 sfz instrument port",
+   "source": "https://github.com/sfzinstruments/DrumGizmo.DRSKit",
+   "license": "CC-BY-4.0",
+   "attribution": "DRS Kit by the DrumGizmo team and Jes Eiler of DRS Drums; SFZ conversion by kinwie (CC-BY-4.0)",
+   "kind": "one-shots",
+   "tags": [
+    "drums"
+   ],
+   "versions": [
+    {
+     "version": "b014489",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/DrumGizmo.DRSKit/archive/b01448990a31f722542f1812e56159a97a6a2a82.zip",
+      "sha256": "43e3b0798c076dd3707e72e6289841a3a10388cf6cda425719065f199975e398",
+      "size": 755269776,
+      "root": "DrumGizmo.DRSKit-b01448990a31f722542f1812e56159a97a6a2a82",
+      "files": 6019,
+      "unpackedSize": 754296296,
+      "formats": [
+       "flac"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "emilyguitar",
+   "name": "Emilyguitar",
+   "author": "Karoryfer Samples",
+   "description": "Karoryfer Samples open source instrument Emilyguitar",
+   "source": "https://github.com/sfzinstruments/karoryfer.emilyguitar",
+   "license": "CC0-1.0",
+   "kind": "multisample",
+   "tags": [
+    "guitar"
+   ],
+   "versions": [
+    {
+     "version": "1.001",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/karoryfer.emilyguitar/releases/download/v1.001/Karoryfer.Emilyguitar.v1.001.zip",
+      "sha256": "ffef3b28972763820bee73660a25cf47ea6e13b184342fd5d325a5631598cacb",
+      "size": 103484350,
+      "root": "Emilyguitar",
+      "files": 323,
+      "unpackedSize": 125538629,
+      "formats": [
+       "wav"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "ergo-eub",
+   "name": "Ergo",
+   "author": "Karoryfer Samples",
+   "description": "Karoryfer Samples open source instrument Ergo electric upright bass",
+   "source": "https://github.com/sfzinstruments/karoryfer.ergo",
+   "license": "CC0-1.0",
+   "kind": "multisample",
+   "tags": [
+    "bass",
+    "upright-bass"
+   ],
+   "versions": [
+    {
+     "version": "1.001",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/karoryfer.ergo/releases/download/v1.001/Karoryfer.Ergo_EUB.v1.001.zip",
+      "sha256": "21202ec315d0f2cffabc7453dafed24451d27657929d4d90860c85f55e42e049",
+      "size": 200612492,
+      "root": "Ergo_EUB",
+      "files": 398,
+      "unpackedSize": 249062099,
+      "formats": [
+       "wav"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "fashionbass",
+   "name": "Fashionbass",
+   "author": "Karoryfer Samples",
+   "description": "Karoryfer Samples open source instrument Fashionbass",
+   "source": "https://github.com/sfzinstruments/karoryfer.fashionbass",
+   "license": "CC0-1.0",
+   "kind": "multisample",
+   "tags": [
+    "bass",
+    "guitar"
+   ],
+   "versions": [
+    {
+     "version": "1.001",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/karoryfer.fashionbass/releases/download/v1.001/Karoryfer.Fashionbass.v1.001.zip",
+      "sha256": "3beaa956b8ff97d9f0e7f31d263453fe113a2d07d4be99146b3590c8f5dd5442",
+      "size": 316328061,
+      "root": "Fashionbass",
+      "files": 426,
+      "unpackedSize": 345335438,
+      "formats": [
+       "wav"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "frankensnare",
+   "name": "Frankensnare",
+   "author": "Karoryfer Samples",
+   "description": "Collection of various snare drum samples",
+   "source": "https://github.com/sfzinstruments/karoryfer.frankensnare",
+   "license": "CC0-1.0",
+   "kind": "one-shots",
+   "tags": [
+    "drums",
+    "snare"
+   ],
+   "versions": [
+    {
+     "version": "2.100",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/karoryfer.frankensnare/releases/download/v2.100/Frankensnare_2100.zip",
+      "sha256": "03defbfbc5232a5eafa69e839e43b33f8e0746ea9a098fc2b4f411e8112a732a",
+      "size": 365639598,
+      "files": 3580,
+      "unpackedSize": 436199553,
+      "formats": [
+       "flac",
+       "wav"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "ganjo",
+   "name": "Ganjo",
+   "author": "itsclipping",
+   "description": "Open-source guitar banjo samples",
+   "source": "https://github.com/sfzinstruments/ganjo",
+   "license": "CC0-1.0",
+   "kind": "multisample",
+   "tags": [
+    "guitar",
+    "banjo"
+   ],
+   "versions": [
+    {
+     "version": "1.000",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/ganjo/releases/download/v1.000/ganjo-v1.000.zip",
+      "sha256": "94f3e91cf74abab0b72e034ebf88e447af3682ae1c308625eb40f0b7b11488a1",
+      "size": 24314117,
+      "root": "ganjo",
+      "files": 61,
+      "unpackedSize": 26113135,
+      "formats": [
+       "wav"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "gogodze-phu-vol-i",
+   "name": "Gogodze Phu Vol. I",
+   "author": "Karoryfer Samples",
+   "description": "Karoryfer Samples open source instrument Gogodze Phu Vol I",
+   "source": "https://github.com/sfzinstruments/karoryfer.gogodze-phu-vol-i",
+   "license": "CC0-1.0",
+   "kind": "one-shots",
+   "tags": [
+    "synth",
+    "drone"
+   ],
+   "versions": [
+    {
+     "version": "1.001",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/karoryfer.gogodze-phu-vol-i/releases/download/v1.001/Karoryfer.Gogodze_Phu_vol_I.v1.001.zip",
+      "sha256": "ff33fb8ba5495990a1d57a9f84031bf47158ef1b7c18b0b11307f1a8e6238be4",
+      "size": 31249753,
+      "root": "Gogodze_Phu_vol_I",
+      "files": 544,
+      "unpackedSize": 92764182,
+      "formats": [
+       "wav"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "gogodze-phu-vol-ii",
+   "name": "Gogodze Phu Vol. II",
+   "author": "Karoryfer Samples",
+   "description": "Karoryfer Samples open source instrument Gogodze Phu Vol II",
+   "source": "https://github.com/sfzinstruments/karoryfer.gogodze-phu-vol-ii",
+   "license": "CC0-1.0",
+   "kind": "one-shots",
+   "tags": [
+    "synth",
+    "drone"
+   ],
+   "versions": [
+    {
+     "version": "1.001",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/karoryfer.gogodze-phu-vol-ii/releases/download/v1.001/Karoryfer_Gogodze_Phu_vol_II.v1.001.zip",
+      "sha256": "3ff7728f82001af2144e42d94c29770cded57389018e27d4a281f1a0496f7d49",
+      "size": 139517148,
+      "root": "Gogodze_Phu_vol_II",
+      "files": 1701,
+      "unpackedSize": 493835939,
+      "formats": [
+       "wav"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "growlybass",
+   "name": "Growlybass",
+   "author": "Karoryfer Samples",
+   "description": "Karoryfer Samples open source instrument Growlybass",
+   "source": "https://github.com/sfzinstruments/karoryfer.growlybass",
+   "license": "CC0-1.0",
+   "kind": "multisample",
+   "tags": [
+    "bass",
+    "guitar"
+   ],
+   "versions": [
+    {
+     "version": "1.002",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/karoryfer.growlybass/releases/download/v1.002/Karoryfer.Growlybass.v1.002.zip",
+      "sha256": "b92dca75494fa39d6e8d8b8addaabfe70c5aaa59b5f9a0f624be6de51a2374bc",
+      "size": 167454256,
+      "root": "Growlybass",
+      "files": 380,
+      "unpackedSize": 190765319,
+      "formats": [
+       "wav"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "headroom-piano",
+   "name": "Headroom Piano",
+   "author": "Bengt Nilsson",
+   "description": "Yamaha C3 Grand Piano",
+   "source": "https://github.com/sfzinstruments/BengtNilsson.HeadroomPiano",
+   "license": "CC-BY-4.0",
+   "attribution": "Headroom Piano by Bengt Nilsson, SFZ conversion by kinwie (CC-BY-4.0)",
+   "kind": "multisample",
+   "tags": [
+    "piano"
+   ],
+   "versions": [
+    {
+     "version": "2a7df3f",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/BengtNilsson.HeadroomPiano/archive/2a7df3f7252227a3484202c1d61bc1bfe352a971.zip",
+      "sha256": "13ca4be08891e630ef5df8a19969287070451a361260f4ce921af5fa37de8f22",
+      "size": 140565416,
+      "root": "BengtNilsson.HeadroomPiano-2a7df3f7252227a3484202c1d61bc1bfe352a971",
+      "files": 300,
+      "unpackedSize": 156227297,
+      "formats": [
+       "flac"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "horse-pulse",
+   "name": "Horse Pulse",
+   "author": "Karoryfer Samples",
+   "description": "Sample library of a bass tagelharpa, played pizzicato",
+   "source": "https://github.com/sfzinstruments/Karoryfer.HorsePulse",
+   "license": "CC0-1.0",
+   "kind": "multisample",
+   "tags": [
+    "strings",
+    "folk"
+   ],
+   "versions": [
+    {
+     "version": "1.000",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/Karoryfer.HorsePulse/releases/download/v1.000/Karoryfer_Horse_Pulse_1000.zip",
+      "sha256": "52157e831b82e0b1c512abda701f9133b8cd415b42a696b4d9b133946fa2e458",
+      "size": 147505176,
+      "files": 559,
+      "unpackedSize": 196068504,
+      "formats": [
+       "wav"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "hungarian-zither",
+   "name": "Hungarian Zither",
+   "author": "Karoryfer Samples",
+   "description": "Sample pack by Karoryfer Samples.",
+   "source": "https://github.com/sfzinstruments/hungarian_zither",
+   "license": "CC0-1.0",
+   "kind": "multisample",
+   "tags": [
+    "zither",
+    "folk"
+   ],
+   "versions": [
+    {
+     "version": "1.001",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/hungarian_zither/releases/download/v1.001/hungarian_prime_zither_1001.zip",
+      "sha256": "49962554dc9480870ee9ae959e36789448d940709164291799c8027f6e276119",
+      "size": 176636805,
+      "files": 210,
+      "unpackedSize": 178322900,
+      "formats": [
+       "flac"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "ixox-flute",
+   "name": "Ixox Flute",
+   "author": "Xavier Hosxe",
+   "description": "sfz version of the Xavier Hosxe's VSTi plugin",
+   "source": "https://github.com/sfzinstruments/Ixox.Flute",
+   "license": "CC-BY-4.0",
+   "attribution": "Ixox Flute by Xavier Hosxe, SFZ conversion by kinwie (CC-BY-4.0)",
+   "kind": "multisample",
+   "tags": [
+    "flute",
+    "wind"
+   ],
+   "versions": [
+    {
+     "version": "0cc5446",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/Ixox.Flute/archive/0cc54468bb0d2d9b32921958585caad65ba8df21.zip",
+      "sha256": "60a0f8f0514ce0de920853433c05fcb3524bab435d5822c3c95caa0cf0d1da5a",
+      "size": 9538321,
+      "root": "Ixox.Flute-0cc54468bb0d2d9b32921958585caad65ba8df21",
+      "files": 81,
+      "unpackedSize": 10215373,
+      "formats": [
+       "flac"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "cello",
+   "name": "Karoryfer x bigcat Cello",
+   "author": "Karoryfer Samples, bigcat instruments",
+   "description": "Karoryfer Samples and Bigcat Instruments open source cello",
+   "source": "https://github.com/sfzinstruments/karoryfer-bigcat.cello",
+   "license": "CC0-1.0",
+   "kind": "multisample",
+   "tags": [
+    "strings",
+    "cello"
+   ],
+   "versions": [
+    {
+     "version": "1.001",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/karoryfer-bigcat.cello/releases/download/v1.001/Karoryfer_Bigcat_cello.v1.001.zip",
+      "sha256": "f340e2afc161de70b0484cda964f2e17e5b0c1e271fc18ade6a21bd0cc3c5e22",
+      "size": 132605500,
+      "root": "Karoryfer_Bigcat_cello",
+      "files": 479,
+      "unpackedSize": 142714504,
+      "formats": [
+       "wav"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "bigcat-cello",
+   "name": "Karoryfer × bigcat Cello",
+   "author": "Karoryfer × bigcat instruments",
+   "description": "Karoryfer Samples and Bigcat Instruments open source cello",
+   "source": "https://github.com/sfzinstruments/karoryfer-bigcat.cello",
+   "license": "CC0-1.0",
+   "kind": "multisample",
+   "tags": [
+    "cello",
+    "strings"
+   ],
+   "versions": [
+    {
+     "version": "1.001",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/karoryfer-bigcat.cello/releases/download/v1.001/Karoryfer_Bigcat_cello.v1.001.zip",
+      "sha256": "f340e2afc161de70b0484cda964f2e17e5b0c1e271fc18ade6a21bd0cc3c5e22",
+      "size": 132605500,
+      "root": "Karoryfer_Bigcat_cello",
+      "files": 479,
+      "unpackedSize": 142714504,
+      "formats": [
+       "wav"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "meatbass",
+   "name": "Meatbass",
+   "author": "Karoryfer Samples",
+   "description": "Karoryfer Samples open source instrument Meatbass",
+   "source": "https://github.com/sfzinstruments/karoryfer.meatbass",
+   "license": "CC0-1.0",
+   "kind": "multisample",
+   "tags": [
+    "bass",
+    "guitar"
+   ],
+   "versions": [
+    {
+     "version": "1.001",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/karoryfer.meatbass/releases/download/v1.001/Karoryfer.Meatbass.v1.001.zip",
+      "sha256": "bc053061d4f39fb76ba56bc1f323efa228d1f63757c331738812479bcf04fe96",
+      "size": 255425351,
+      "root": "Meatbass",
+      "files": 536,
+      "unpackedSize": 296405063,
+      "formats": [
+       "wav"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "solo-sax",
+   "name": "MTG Solo Sax",
+   "author": "Music Technology Group",
+   "description": "A complete set of Soprano, Alto, Tenor and Baritone solo saxophones.",
+   "source": "https://github.com/sfzinstruments/MTG.SoloSax",
+   "license": "CC-BY-4.0",
+   "attribution": "Solo Saxophones by the Music Technology Group, Universitat Pompeu Fabra; SFZ conversion by kinwie (CC-BY-4.0)",
+   "kind": "multisample",
+   "tags": [
+    "saxophone",
+    "wind"
+   ],
+   "versions": [
+    {
+     "version": "b494d25",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/MTG.SoloSax/archive/b494d256549b3d088fdec176ce82867f8a1f58b2.zip",
+      "sha256": "ea91b5b7ac3199701155a49a22fc4f221bd7c74865ebdad5f12a917352b6d291",
+      "size": 105062187,
+      "root": "MTG.SoloSax-b494d256549b3d088fdec176ce82867f8a1f58b2",
+      "files": 737,
+      "unpackedSize": 110931965,
+      "formats": [
+       "flac"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "muldjord-kit",
+   "name": "Muldjord Kit",
+   "author": "Lars Muldjord",
+   "description": "DrumGizmo MuldjordKit v1.0 sfz instrument port",
+   "source": "https://github.com/sfzinstruments/DrumGizmo.MuldjordKit",
+   "license": "CC-BY-4.0",
+   "attribution": "Muldjord Kit by Lars Muldjord of DrumGizmo; SFZ conversion by kinwie (CC-BY-4.0)",
+   "kind": "one-shots",
+   "tags": [
+    "drums"
+   ],
+   "versions": [
+    {
+     "version": "fc16571",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/DrumGizmo.MuldjordKit/archive/fc165714974aa843125ce88597f341b31376e1d5.zip",
+      "sha256": "98ed34f4d5fbb47c72cd760c458db0528aa71f28d7dd219652a145d5d8ce3259",
+      "size": 346255411,
+      "root": "DrumGizmo.MuldjordKit-fc165714974aa843125ce88597f341b31376e1d5",
+      "files": 4064,
+      "unpackedSize": 347280240,
+      "formats": [
+       "flac"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "naked-drums",
+   "name": "Naked Drums",
+   "author": "Wilkinson Audio",
+   "description": "Multi-mics drumkit with 10 round-robins, up to 5 velocity layers and several mic layers",
+   "source": "https://github.com/sfzinstruments/WilkinsonAudio.NakedDrums",
+   "license": "CC-BY-4.0",
+   "attribution": "Naked Drums by Wilkinson Audio, SFZ conversion by kinwie (CC-BY-4.0)",
+   "kind": "one-shots",
+   "tags": [
+    "drums"
+   ],
+   "versions": [
+    {
+     "version": "407732a",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/WilkinsonAudio.NakedDrums/archive/407732a548606ac715ad8f3fbac63d9f4df77c0d.zip",
+      "sha256": "a58f73d1c143f77809e45395965895b513890fa2cc7f902172e407862fcc7f11",
+      "size": 1283095413,
+      "root": "WilkinsonAudio.NakedDrums-407732a548606ac715ad8f3fbac63d9f4df77c0d",
+      "files": 3840,
+      "unpackedSize": 1284992716,
+      "formats": [
+       "flac"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "osiris-piano",
+   "name": "Osiris Piano",
+   "author": "Versilian Studios, Karoryfer Samples",
+   "description": "Versilian Studios and Karoryfer Samples Osiris Piano",
+   "source": "https://github.com/sfzinstruments/Osiris_Piano",
+   "license": "CC0-1.0",
+   "kind": "multisample",
+   "tags": [
+    "piano",
+    "keys"
+   ],
+   "versions": [
+    {
+     "version": "0.925",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/Osiris_Piano/releases/download/v0.925/Osiris_Piano_0925.zip",
+      "sha256": "54ef210b671ea38c4e77291714b5376af28f35803f7c1338737d0f402de02768",
+      "size": 458671376,
+      "root": "Osiris Piano",
+      "files": 1242,
+      "unpackedSize": 489931629,
+      "formats": [
+       "flac"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "pastabass",
+   "name": "Pastabass",
+   "author": "Karoryfer Samples",
+   "description": "Karoryfer Samples open source instrument Pastabass",
+   "source": "https://github.com/sfzinstruments/karoryfer.pastabass",
+   "license": "CC0-1.0",
+   "kind": "multisample",
+   "tags": [
+    "bass",
+    "guitar"
+   ],
+   "versions": [
+    {
+     "version": "1.101",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/karoryfer.pastabass/releases/download/v1.101/Karoryfer.Pastabass.v1.101.zip",
+      "sha256": "df2bf12256e24bb3407d204105365cf29f4b8d90211225ee1a9d507f0670805c",
+      "size": 315271331,
+      "root": "Pastabass",
+      "files": 766,
+      "unpackedSize": 487225255,
+      "formats": [
+       "wav"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "tr808-fischer",
+   "name": "Roland TR-808 (Michael Fischer)",
+   "author": "Michael Fischer",
+   "description": "Sample pack by Michael Fischer.",
+   "source": "https://github.com/tidalcycles/sounds-tr808-fischer",
+   "license": "CC0-1.0",
+   "kind": "one-shots",
+   "tags": [
+    "drums",
+    "808",
+    "drum-machine"
+   ],
+   "versions": [
+    {
+     "version": "85fbecf",
+     "asset": {
+      "url": "https://github.com/tidalcycles/sounds-tr808-fischer/archive/85fbecf1bec32553395625ea659e2a56dfd7c0e1.zip",
+      "sha256": "3c315791e070972b4c50035b5ee511eb744d0db5980d984ea624eb222f4eb794",
+      "size": 7514792,
+      "root": "sounds-tr808-fischer-85fbecf1bec32553395625ea659e2a56dfd7c0e1",
+      "files": 116,
+      "unpackedSize": 12671398,
+      "formats": [
+       "wav"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sams-sonor",
+   "name": "Sam's Sonor",
+   "author": "Sam Greene",
+   "description": "Sam Greene Sonor Force 3001 drumkit",
+   "source": "https://github.com/sfzinstruments/SamsSonor",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "Sam's Sonor by Sam Greene, SFZ conversion by kinwie (CC-BY-SA-4.0)",
+   "kind": "one-shots",
+   "tags": [
+    "drums"
+   ],
+   "versions": [
+    {
+     "version": "ef3e320",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/SamsSonor/archive/ef3e32058924ed1c3335e86d03094d3f310a9104.zip",
+      "sha256": "fcbca4dd398666f2908995218394c3af938817580304316f618dead41eaaff2c",
+      "size": 36203868,
+      "root": "SamsSonor-ef3e32058924ed1c3335e86d03094d3f310a9104",
+      "files": 114,
+      "unpackedSize": 36455018,
+      "formats": [
+       "flac"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "scarypiano",
+   "name": "Scarypiano",
+   "author": "Karoryfer Samples",
+   "description": "Karoryfer Samples open source instrument Scarypiano based on University of Iowa piano samples",
+   "source": "https://github.com/sfzinstruments/karoryfer.scarypiano",
+   "license": "CC0-1.0",
+   "kind": "multisample",
+   "tags": [
+    "piano",
+    "keys"
+   ],
+   "versions": [
+    {
+     "version": "1.002",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/karoryfer.scarypiano/releases/download/v1.002/Karoryfer.Scarypiano.v1.002.zip",
+      "sha256": "559170a198932aeb41d1eb255e48b920f0479efd425e01295ad449a7d6e5c625",
+      "size": 359098429,
+      "root": "Scarypiano",
+      "files": 430,
+      "unpackedSize": 586874853,
+      "formats": [
+       "wav"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "shinyguitar",
+   "name": "Shinyguitar",
+   "author": "Karoryfer Samples",
+   "description": "Karoryfer Samples open source instrument Shinyguitar",
+   "source": "https://github.com/sfzinstruments/karoryfer.shinyguitar",
+   "license": "CC0-1.0",
+   "kind": "multisample",
+   "tags": [
+    "guitar"
+   ],
+   "versions": [
+    {
+     "version": "1.002",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/releases/download/v1.002/Karoryfer.Shinyguitar.v1.002.zip",
+      "sha256": "23cf4030cbf9ce9e2c84d7cbb1c022fbca124bfff0ad118a14eda7cf6c921d7b",
+      "size": 368411844,
+      "root": "Shinyguitar",
+      "files": 846,
+      "unpackedSize": 460397483,
+      "formats": [
+       "wav"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sneakybass",
+   "name": "Sneakybass",
+   "author": "Karoryfer Samples",
+   "description": "Sneakybass sample library of a double bass played pizzicato at sneaky late night practice volume",
+   "source": "https://github.com/sfzinstruments/karoryfer.sneakybass",
+   "license": "CC0-1.0",
+   "kind": "multisample",
+   "tags": [
+    "bass",
+    "double-bass"
+   ],
+   "versions": [
+    {
+     "version": "1.000",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/releases/download/v1.000/Sneakybass_v1.000.zip",
+      "sha256": "df57ef935f2d006d83f898f615893cd2e9f93d00d01fb03921c54cd6dd5014dd",
+      "size": 340462855,
+      "root": "Sneakybass",
+      "files": 660,
+      "unpackedSize": 418707524,
+      "formats": [
+       "wav"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "squidpipes",
+   "name": "Squidpipes",
+   "author": "Karoryfer Samples",
+   "description": "Karoryfer Samples open source instrument Squidpipes",
+   "source": "https://github.com/sfzinstruments/karoryfer.squidpipes",
+   "license": "CC0-1.0",
+   "kind": "multisample",
+   "tags": [
+    "wind",
+    "pipes"
+   ],
+   "versions": [
+    {
+     "version": "1.001",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/karoryfer.squidpipes/releases/download/v1.001/karoryfer.squidpipes-v1.001.zip",
+      "sha256": "0f8406e72e673209ad92274dbd57ece869d802a420ec0535092e87f63ff2921b",
+      "size": 44187394,
+      "root": "karoryfer.squidpipes-master",
+      "files": 420,
+      "unpackedSize": 53854479,
+      "formats": [
+       "wav"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "stargate-sample-pack",
+   "name": "Stargate Sample Pack",
+   "author": "Stargate DAW contributors",
+   "description": "Open source, public domain sample pack, suitable for redistribution with Stargate DAW projects. Contributions welcome!",
+   "source": "https://github.com/stargatedaw/stargate-sample-pack",
+   "license": "CC0-1.0",
+   "kind": "mixed",
+   "tags": [
+    "drums",
+    "synth",
+    "loops"
+   ],
+   "versions": [
+    {
+     "version": "dbfd6ec",
+     "asset": {
+      "url": "https://github.com/stargatedaw/stargate-sample-pack/archive/dbfd6ec52d4ed53b60bdbea5fc6adf295127c027.zip",
+      "sha256": "edf9926f4b5ea7876de77ca503f4cf3ce9569860cc6ad71e9964c380affbdbd9",
+      "size": 197458267,
+      "root": "stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027",
+      "files": 346,
+      "unpackedSize": 270315218,
+      "formats": [
+       "wav"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "steel-drum",
+   "name": "Steel Drum",
+   "author": "Jeff Learman",
+   "description": "Chromatic C Tenor Steel Drum sampled instrument, sfz format, version 2",
+   "source": "https://github.com/sfzinstruments/jlearman.SteelDrum",
+   "license": "Unlicense",
+   "kind": "multisample",
+   "tags": [
+    "steel-drum",
+    "percussion"
+   ],
+   "versions": [
+    {
+     "version": "dc15a36",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/jlearman.SteelDrum/archive/dc15a36ad69a43b0d240fcbd0cc78fbc61b2b47e.zip",
+      "sha256": "ae65eeba3971ef910ac138c0221cef3f86a4de7578eedeb381f05e1050e085f6",
+      "size": 39763772,
+      "root": "jlearman.SteelDrum-dc15a36ad69a43b0d240fcbd0cc78fbc61b2b47e",
+      "files": 369,
+      "unpackedSize": 43390741,
+      "formats": [
+       "flac",
+       "mp3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "string-cyborgs",
+   "name": "String Cyborgs",
+   "author": "Karoryfer Samples",
+   "description": "Karoryfer Samples open source instrument String Cyborgs",
+   "source": "https://github.com/sfzinstruments/karoryfer.string-cyborgs",
+   "license": "CC0-1.0",
+   "kind": "multisample",
+   "tags": [
+    "strings"
+   ],
+   "versions": [
+    {
+     "version": "1.001",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/karoryfer.string-cyborgs/releases/download/v1.001/Karoryfer.String_Cyborgs.v1.001.zip",
+      "sha256": "92974bfef97c7dfc0e50abb9a262d6d39b8551efa5750b5fce5a62cb532da3e2",
+      "size": 63765812,
+      "root": "String_Cyborgs",
+      "files": 224,
+      "unpackedSize": 75981440,
+      "formats": [
+       "wav"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "swagbass",
+   "name": "Swagbass",
+   "author": "Karoryfer Samples",
+   "description": "Karoryfer Samples open source instrument Swagbass",
+   "source": "https://github.com/sfzinstruments/karoryfer.swagbass",
+   "license": "CC0-1.0",
+   "kind": "multisample",
+   "tags": [
+    "bass",
+    "guitar"
+   ],
+   "versions": [
+    {
+     "version": "1.001",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/karoryfer.swagbass/releases/download/v1.001/Karoryfer.Swagbass.v1.001.zip",
+      "sha256": "4b4db964413be99a597da246651961e1c4dbb0004db49daccd11387c5f9a535a",
+      "size": 144579232,
+      "root": "Swagbass",
+      "files": 341,
+      "unpackedSize": 174246979,
+      "formats": [
+       "wav"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "swirly-drums",
+   "name": "Swirly Drums",
+   "author": "Karoryfer Samples",
+   "description": "Sample pack by Karoryfer Samples.",
+   "source": "https://github.com/sfzinstruments/karoryfer.swirly-drums",
+   "license": "CC0-1.0",
+   "kind": "one-shots",
+   "tags": [
+    "drums"
+   ],
+   "versions": [
+    {
+     "version": "1.104",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/karoryfer.swirly-drums/releases/download/v1.104/Swirly.Drums_1104.zip",
+      "sha256": "dbeb1ad04052da1bada490ced8cc7d9fdd3b21ea90f7c6020269968b70f836c3",
+      "size": 868594745,
+      "files": 4796,
+      "unpackedSize": 1826756653,
+      "formats": [
+       "wav"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "the-hat-with-the-phat",
+   "name": "The Hat With The Phat",
+   "author": "Karoryfer Samples",
+   "description": "A free sample library of a giant hi-hat made up of two ride cymbals",
+   "source": "https://github.com/sfzinstruments/Karoryfer.TheHatWithThePhat",
+   "license": "CC0-1.0",
+   "kind": "one-shots",
+   "tags": [
+    "drums",
+    "cymbals"
+   ],
+   "versions": [
+    {
+     "version": "1.001",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/Karoryfer.TheHatWithThePhat/releases/download/v1.001/The.Hat.With.The.Phat.bank.zip",
+      "sha256": "55a64a4b96071d4cc38c8f491de6a7b6bc3673b4ecfdc4a6929502a468285fbd",
+      "size": 666069141,
+      "files": 712,
+      "unpackedSize": 983405991,
+      "formats": [
+       "wav"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "libre-sample-pack",
+   "name": "The Libre Sample Pack",
+   "author": "FOSS musicians",
+   "description": "A free sample and preset pack made by FOSS enthusiasts, for anyone!",
+   "source": "https://github.com/TheSmallTeaBoi/the-libre-sample-pack",
+   "license": "CC0-1.0",
+   "kind": "mixed",
+   "tags": [
+    "drums",
+    "synth",
+    "vocals",
+    "loops"
+   ],
+   "versions": [
+    {
+     "version": "23c0234",
+     "asset": {
+      "url": "https://github.com/TheSmallTeaBoi/the-libre-sample-pack/archive/23c02341707128162fc875e622f41b6af921fed3.zip",
+      "sha256": "82e352bf834cde829074444a0c8696843aacfd7f98e3383ce865e07ff1eb26d3",
+      "size": 378863318,
+      "root": "the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3",
+      "files": 428,
+      "unpackedSize": 478530899,
+      "formats": [
+       "flac",
+       "wav"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "unruly-drums",
+   "name": "Unruly Drums",
+   "author": "Karoryfer Samples",
+   "description": "A drum kit where every drum has snare wires on it, including the kick",
+   "source": "https://github.com/sfzinstruments/karoryfer.unruly-drums",
+   "license": "CC0-1.0",
+   "kind": "one-shots",
+   "tags": [
+    "drums"
+   ],
+   "versions": [
+    {
+     "version": "1.100",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/karoryfer.unruly-drums/releases/download/v1.100/Unruly_Drums_1100.zip",
+      "sha256": "8d8d8075570088658cfce5de6cc6df1fa1340cac9ec808da130e19b1463b1f90",
+      "size": 676343466,
+      "files": 5865,
+      "unpackedSize": 815495939,
+      "formats": [
+       "flac",
+       "wav"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "virtuosity-drums",
+   "name": "Virtuosity Drums",
+   "author": "Versilian Studios, Karoryfer Samples",
+   "description": "Virtuosity Drums KVRDC'21 entry by Versilian Studios and Karoryfer Samples",
+   "source": "https://github.com/sfzinstruments/virtuosity_drums",
+   "license": "CC0-1.0",
+   "kind": "one-shots",
+   "tags": [
+    "drums"
+   ],
+   "versions": [
+    {
+     "version": "0.925",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/virtuosity_drums/releases/download/v0.925/Virtuosity_Drums_v0.925.zip",
+      "sha256": "c6c5d0fe11a394e94be3146a950c3377ec102cb57d189d5a23cec26183d1963a",
+      "size": 1227151376,
+      "files": 4858,
+      "unpackedSize": 1488795308,
+      "formats": [
+       "flac",
+       "wav"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "war-tuba",
+   "name": "War Tuba",
+   "author": "Karoryfer Samples",
+   "description": "Karoryfer Samples open source instrument War Tuba",
+   "source": "https://github.com/sfzinstruments/karoryfer.war-tuba",
+   "license": "CC0-1.0",
+   "kind": "multisample",
+   "tags": [
+    "tuba",
+    "brass"
+   ],
+   "versions": [
+    {
+     "version": "1.002",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/karoryfer.war-tuba/releases/download/v1.002/Karoryfer_War_Tuba_v1002.zip",
+      "sha256": "4f0b065c18b89111df4281df34c5120cd2d5b9a0c6b316835ec08d7891fd88d9",
+      "size": 109135588,
+      "root": "War_tuba",
+      "files": 1443,
+      "unpackedSize": 140160781,
+      "formats": [
+       "wav"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "weresax",
+   "name": "Weresax",
+   "author": "Karoryfer Samples",
+   "description": "Karoryfer Samples open source instrument Weresax",
+   "source": "https://github.com/sfzinstruments/karoryfer.weresax",
+   "license": "CC0-1.0",
+   "kind": "multisample",
+   "tags": [
+    "saxophone",
+    "wind"
+   ],
+   "versions": [
+    {
+     "version": "1.003",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/karoryfer.weresax/releases/download/v1.003/Karoryfer.Weresax.v.1.003.zip",
+      "sha256": "916dcb44b2ec8f03a3578c374dd1f1fdaa43e9e0264d921f65da2a339539d2ba",
+      "size": 197565664,
+      "root": "Weresax",
+      "files": 256,
+      "unpackedSize": 203626417,
+      "formats": [
+       "wav"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "zamenhof-stickmusterstuch-error",
+   "name": "Zamenhof Stickmusterstuch Error",
+   "author": "Karoryfer Samples",
+   "description": "Zamenhof Stickmusterstuch Error samples by Ludwik Zamenhof",
+   "source": "https://github.com/sfzinstruments/zamenhof_stickmusterstuch_error",
+   "license": "CC0-1.0",
+   "kind": "multisample",
+   "tags": [
+    "synth",
+    "glitch"
+   ],
+   "versions": [
+    {
+     "version": "1.000",
+     "asset": {
+      "url": "https://github.com/sfzinstruments/zamenhof_stickmusterstuch_error/releases/download/v1.000/Zamenhof_Stickmusterstuch_Error.Eins_and_Zwei.v1.000.zip",
+      "sha256": "2aa67969c57eec81b4af43773686dbb4db32423a2fa4e5146a5dc6e276948ea7",
+      "size": 79010316,
+      "root": "Zamenhof_Stickmusterstuch_Error",
+      "files": 170,
+      "unpackedSize": 121111643,
+      "formats": [
+       "wav"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
